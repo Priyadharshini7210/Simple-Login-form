@@ -1,0 +1,334 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: 'Poppins',sans-serif;
+}
+
+h1,h2,h3,h4,p{
+    font-family: 'Merriweather',serif;
+}
+
+.main{
+    width: 100%;
+    background: linear-gradient(to top,rgba(0,0,0,0.7),rgba(0,0,0,0.7)) ,url(blue\ image.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+
+.logo{
+    color:blue;
+    text-decoration: uppercase;
+  
+    font-size: 35px;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu{
+    width:400px;
+    float: left;
+    height: 70px;  
+}
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: lightgray;
+    
+    font-weight: bold;
+    transition:0.4s ease-in-out;
+}
+
+ul li a:hover{
+    color: blue;
+}
+
+.search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+}
+
+.srch{
+    
+    width: 200px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid blue;
+    margin-top: 13px;
+    color: lightgray;
+    border-right: none;
+    font-size: 16px;
+    float: left;
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.btn{
+    width:100px;
+    height:40px;
+    background:blue;
+    border:2px solid blue;
+    margin-top: 13px;
+    color: lightgray;
+    font-size: 15px;
+    border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.btn:focus{
+    outline: none;
+}
+
+.srch:focus{
+    outline: none;
+}
+ 
+.content{
+    width: 1200px;
+    height:auto;
+    margin: auto;
+    color: lightgray;
+    position: relative;
+}
+
+.content .para{
+    padding-left: 20px;
+    padding-bottom: 30px;
+    letter-spacing:1.2px;
+    line-height: 25px;
+}
+
+.content h1{
+   
+    font-size: 50px; 
+    padding-left: 20px;
+    margin-top: 5%;
+    letter-spacing: 1.5px;
+}
+
+.content .cn{
+    width: 160px;
+    height: 40px;
+    background: blue;
+    border-radius: 100px;
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.content .cn a{
+    color: black;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.cn:hover{
+    background-color: lightgray;
+    color: blue;
+}
+
+.content span{
+    color: blue;
+    font-size: 60px;
+}
+
+.wrapper{
+    width: 350px;
+    height: auto;
+    position: absolute;
+    top: 0px;
+    left: 800px;
+    backdrop-filter: blur(10px);
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 15px;
+    border: 2px solid lightgray;
+    padding: 15px;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 10px 2px  rgba(0,0,0,1.0);
+}
+
+.loginheader{
+    position: absolute;
+    top: 0px;
+    left: 40%;
+    transform: translateX(-25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    width: 120px;
+    height: 50px;
+    border-radius: 0px 0px 20px 20px;
+}
+
+.loginheader h2{
+    font-size: 25px;
+    color: lightgray;
+    
+}
+
+.forgot a{
+    text-decoration: none;
+    color: var(--second-color);
+}
+
+.register a{
+    text-decoration: none;
+    color: var(--second-color);
+}
+
+.inputbox{
+     position: relative;
+     margin-top: 45px;
+     display: flex;
+     flex-direction: column;
+}
+
+.inputfield{
+    width:80%;
+    height: 35px;
+    font-size: 13px;
+    margin-top: 20px;
+    background: transparent;
+    color: lightgray;
+    outline: none;
+    border: 2px solid lightgray;
+    border-radius: 15px;
+    margin-left: 20px;
+    padding-left: 20px;
+    letter-spacing:1.2px;
+  
+ }
+
+.inputbox i{
+    position: absolute;
+    right:35px;
+    top: 32px;
+    color: blue;
+    pointer-events: none;
+}
+
+
+#pass{
+    margin-top: 0%;
+}
+
+#user{
+    margin-bottom: 0%;
+}
+ 
+
+.inputbox1 i {
+    position: absolute;
+    right: 35px;
+    top: 91px;  
+}
+
+.inputbox1{
+    margin-top: 23px;
+    margin-bottom: 20px;
+}
+
+.remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 19px;
+}
+
+.rememberme{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.forgot{
+    
+    margin-left: 5px;
+}
+
+.forgot a{
+    color: #ccc;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot a:hover{
+    text-decoration: underline;
+    color: #4dabf7;
+}
+
+.input-submit{
+    width: 100%;
+    height: 50px;
+    background: blue;
+    color: lightgray;
+    font-size: 17px;
+    font-weight: bold;
+    border:none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s;
+    margin-bottom:20px;
+}
+
+.input-submit:hover{
+    background: lightgray;
+    color: blue;
+}
+
+.register{
+    text-align:center;
+    cursor: default;
+    font-size: 14px;
+}
+
+.register a{
+    font-weight: 500;
+    cursor: pointer;
+}
+ 
+.register a:hover{
+    color: #66ccff;
+    text-decoration:underline ;
+}
+
+
+
+
+ 
